@@ -1,0 +1,114 @@
+main
+{
+	height: calc(100vh - 50px);
+	overflow-y: hidden;
+	display: flex;
+	background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+}
+
+#main-wrapper
+{
+	flex-grow: 1;
+	height: 100%;
+	overflow-y: auto;
+	animation: fadeIn 0.3s ease;
+}
+
+#sidebar
+{
+	height: 100%;
+	width: 228px;	
+	flex-shrink: 0;
+	background: linear-gradient(180deg, #2c3e50 0%, #1a252f 100%);
+	overflow-y: auto;
+	transition: all 0.3s ease;
+	box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+}
+
+#sidebar-toggler-btn
+{
+	cursor: pointer;
+	transition: all 0.3s ease;
+	padding: 0.5rem;
+	border-radius: 8px;
+}
+
+#sidebar-toggler-btn:hover
+{
+	background: rgba(255, 107, 107, 0.1);
+	color: var(--accent-color);
+	transform: scale(1.1);
+}
+
+.sidebar-hide
+{
+	width: 0px !important;
+}
+
+#sidebar ul
+{
+	list-style-type: none;
+	padding: 0;
+}
+
+#sidebar ul li
+{
+	color: white;
+	font-size: 16px;
+	transition: all 0.3s ease;
+}
+
+#sidebar ul li:first-child, #sidebar ul li:last-child
+{
+	text-align: center;
+	margin: 5px;
+}
+
+#sidebar ul li a:not(.btn)
+{
+	text-decoration: none;
+	color: #c5bec9;
+	display: inline-block;
+	width: 100%;
+	padding: 12px 15px;
+	transition: all 0.3s ease;
+	position: relative;
+}
+
+#sidebar ul li a:not(.btn)::before
+{
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	height: 100%;
+	width: 4px;
+	background: var(--accent-color);
+	transform: scaleY(0);
+	transition: transform 0.3s ease;
+}
+
+#sidebar ul li a.active
+{
+	color: white;
+	background-color: rgba(63, 81, 181, 0.2);
+	border-left: 4px solid var(--accent-color);
+	font-weight: 600;
+}
+
+#sidebar ul li a.active::before
+{
+	transform: scaleY(1);
+}
+
+#sidebar ul li a:not(.btn):hover
+{
+	background-color: rgba(255, 107, 107, 0.1);
+	color: #fff;
+	padding-left: 20px;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}

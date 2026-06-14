@@ -1,0 +1,87 @@
+<div id="carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+	<div class="carousel-indicators">
+		<button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+		<button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+		<button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+	</div>
+	<div class="carousel-inner">
+		<div class="carousel-item active" style="position: relative;">
+			<img src="/assets/images/img-1.jpg" class="d-block w-100" alt="Food Donation">
+			<div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 4rem; animation: emojiPulse 5s infinite;">🍽️</div>
+		</div>
+		<div class="carousel-item" style="position: relative;">
+			<img src="/assets/images/img-2.jpg" class="d-block w-100" alt="Community Support">
+			<div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 4rem; animation: emojiBounce 5s infinite;">🤝</div>
+		</div>
+		<div class="carousel-item" style="position: relative;">
+			<img src="/assets/images/img-3.jpg" class="d-block w-100" alt="Sharing Food">
+			<div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 4rem; animation: emojiSwing 5s infinite;">❤️</div>
+		</div>
+	</div>
+	<button class="carousel-control-prev" type="button" data-bs-target="#carousel"
+		data-bs-slide="prev">
+		<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+		<span class="visually-hidden">Previous</span>
+	</button>
+	<button class="carousel-control-next" type="button" data-bs-target="#carousel"
+		data-bs-slide="next">
+		<span class="carousel-control-next-icon" aria-hidden="true"></span>
+		<span class="visually-hidden">Next</span>
+	</button>
+</div>
+
+<style>
+	@keyframes emojiPulse {
+		0%, 100% { 
+			transform: translate(-50%, -50%) scale(1); 
+			opacity: 1;
+		}
+		40% { 
+			transform: translate(-50%, -50%) scale(1.2); 
+			opacity: 1;
+		}
+		60% {
+			transform: translate(-50%, -50%) scale(1.2);
+			opacity: 1;
+		}
+		80% {
+			opacity: 0;
+		}
+	}
+	
+	@keyframes emojiBounce {
+		0%, 100% { 
+			transform: translate(-50%, -50%) translateY(0); 
+			opacity: 1;
+		}
+		20%, 40% { 
+			transform: translate(-50%, -50%) translateY(-20px);
+			opacity: 1;
+		}
+		60% {
+			transform: translate(-50%, -50%) translateY(-20px);
+			opacity: 1;
+		}
+		80% {
+			opacity: 0;
+		}
+	}
+	
+	@keyframes emojiSwing {
+		0%, 100% { 
+			transform: translate(-50%, -50%) rotate(0deg); 
+			opacity: 1;
+		}
+		20%, 40% { 
+			transform: translate(-50%, -50%) rotate(15deg);
+			opacity: 1;
+		}
+		60% {
+			transform: translate(-50%, -50%) rotate(15deg);
+			opacity: 1;
+		}
+		80% {
+			opacity: 0;
+		}
+	}
+</style>

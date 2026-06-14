@@ -1,0 +1,88 @@
+<main>
+	<%- include('../partials/donorSidebar') %>
+	
+	<div id="main-wrapper">
+		
+		<div class="bg-white shadow-sm p-3 rounded-3 m-2">
+			<span class="me-3" id="sidebar-toggler-btn" style="cursor: pointer; transition: all 0.3s ease;">
+				<i class="fas fa-bars" style="font-size: 1.3rem;"></i>
+			</span>
+			<h5 class="m-0 color-theme d-inline-block">
+				<i class="fas fa-tachometer-alt"></i> Dashboard
+			</h5>
+		</div>
+		
+		<div class="d-flex gap-3 flex-wrap m-4 text-white">
+			
+			<div class="bg-success rounded p-4 shadow" style="width: 100%; cursor: pointer;">
+				<div class="d-flex justify-content-between align-items-center">
+					<div>
+						<div class="fs-1 fw-bold"><%= numCollectedDonations %></div>
+						<div class="fs-5">
+							<i class="fas fa-check-circle"></i> Your Donations Collected
+						</div>
+					</div>
+					<i class="fas fa-heartbeat" style="font-size: 3rem; opacity: 0.3;"></i>
+				</div>
+			</div>
+			
+			<div class="bg-primary rounded p-4 shadow" style="width: 250px; cursor: pointer; transition: all 0.3s ease;">
+				<div>
+					<div class="fs-1 fw-bold"><%= numPendingDonations %></div>
+					<div class="fs-5">
+						<i class="fas fa-clock"></i> Pending Requests
+					</div>
+				</div>
+				<small style="opacity: 0.8;">Waiting for approval</small>
+			</div>
+			
+			<div class="bg-success rounded p-4 shadow" style="width: 250px; cursor: pointer; transition: all 0.3s ease;">
+				<div>
+					<div class="fs-1 fw-bold"><%= numAcceptedDonations %></div>
+					<div class="fs-5">
+						<i class="fas fa-thumbs-up"></i> Accepted
+					</div>
+				</div>
+				<small style="opacity: 0.8;">Ready to assign</small>
+			</div>
+			
+			<div class="bg-danger rounded p-4 shadow" style="width: 250px; cursor: pointer; transition: all 0.3s ease;">
+				<div>
+					<div class="fs-1 fw-bold"><%= numAssignedDonations %></div>
+					<div class="fs-5">
+						<i class="fas fa-truck"></i> In Progress
+					</div>
+				</div>
+				<small style="opacity: 0.8;">Being collected</small>
+			</div>
+			
+		</div>
+
+		<style>
+			main {
+				animation: slideInLeft 0.5s ease;
+			}
+			
+			@keyframes slideInLeft {
+				from {
+					opacity: 0;
+					transform: translateX(-20px);
+				}
+				to {
+					opacity: 1;
+					transform: translateX(0);
+				}
+			}
+
+			.bg-success:hover, .bg-primary:hover, .bg-danger:hover {
+				transform: translateY(-8px) scale(1.02);
+				box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2) !important;
+			}
+
+			.rounded-3 {
+				border-radius: 15px !important;
+			}
+		</style>
+		
+	</div>
+</main>
