@@ -7,70 +7,70 @@
 ## **Introduction**
 
 ANNASETU is a Food Donation Management System designed to facilitate the collection and distribution of surplus food to those in need. Our goal is to minimize food waste and help feed the hungry by connecting donors with food banks and shelters.
-<!-- ## **Screenshot** -->
-<!-- Here are some screenshots of ANNASETU website in action:
+  ## **Screenshot** 
+ Here are some screenshots of ANNASETU website in action:
 
 - **Home Page**
- ![Screenshot 2024-06-19 132140](https://github.com/adiitya24/ANNADAATA/assets/124274939/3dee38d1-a40b-4bda-ac26-f71f41b0679e)
+![Home Page](https://github.com/user-attachments/assets/1242f202-7c8e-48f2-960d-67fc45801403)
 
 
 - **Sign up**
 
-  ![Screenshot 2024-06-19 132219](https://github.com/adiitya24/ANNADAATA/assets/124274939/adcc4eb4-482b-4889-8e48-8eb76af7e7c3)
+  ![Sign Up](https://github.com/user-attachments/assets/f1709ae8-d15b-4f7b-b954-d37fe61a121b)
 
 
 - **Sign in**
 
-  ![Screenshot 2024-06-19 132205](https://github.com/adiitya24/ANNADAATA/assets/124274939/022c9904-7668-485c-8bd1-ea9b5276bc9d)
+  ![Sign In](https://github.com/user-attachments/assets/c341c08f-4fde-4387-9aa2-720f23c93fa7)
 
 - **Profile**
-  ![Screenshot 2024-06-19 151755](https://github.com/adiitya24/ANNADAATA/assets/124274939/21143725-5e4b-453a-a000-30d05c200a40)
+   ![Profile](https://github.com/user-attachments/assets/82dd7a7b-389a-49af-bd6f-97872042d8d2)
 
 
 ### **Admin** 
 
 - **Dashboard**
-  ![Screenshot 2024-06-19 151150](https://github.com/adiitya24/ANNADAATA/assets/124274939/89513997-3546-485e-b03d-09dbc562a36a)
+  ![Admin Dashboard](https://github.com/user-attachments/assets/1bc52be5-00e5-43b6-b45a-b759966be15b)
 
 - **Pending Donation**
-  ![Screenshot 2024-06-18 205245](https://github.com/adiitya24/ANNADAATA/assets/124274939/e973159e-5be3-45fc-9435-a0a722479356)
+  ![Admin Pending Donation](https://github.com/user-attachments/assets/cc5adb21-fc04-4267-a694-bac70e469fec)
 
-  ![Screenshot 2024-06-18 205044](https://github.com/adiitya24/ANNADAATA/assets/124274939/f42ef523-9f06-4cbf-87a9-16763af63af9)
+   ![Admin Previous Donations](https://github.com/user-attachments/assets/f45ae852-fc77-422b-aeb1-3b23ed2531c8)
 
 - **Previous Donations**
-  ![Screenshot 2024-06-19 153400](https://github.com/adiitya24/ANNADAATA/assets/124274939/f99e7192-04c4-40e4-a818-b2063bf8b138)
+  ![Previous Donations](https://github.com/user-attachments/assets/10ffb4e3-c466-4c30-b778-e703c441728c)
 
   
 
 - **Agent List**
-  ![Screenshot 2024-06-18 205007](https://github.com/adiitya24/ANNADAATA/assets/124274939/99aaf127-b648-46a8-a3ff-a0105e1abeb6)
+  ![Agent List](https://github.com/user-attachments/assets/3ac9677c-12a7-42eb-9de1-3c1c2bfda311)
 
 
  ### **Donar**
 
  - **Dashboard**
-   ![Screenshot 2024-06-19 153310](https://github.com/adiitya24/ANNADAATA/assets/124274939/114f82cf-63b2-488b-adcd-5f5a40261371)
+   ![Donor Dashboard](https://github.com/user-attachments/assets/ec63bcfe-5032-44d2-a580-05be9bf9face)
 
 - **Donate**
-  ![Screenshot 2024-06-19 152745](https://github.com/adiitya24/ANNADAATA/assets/124274939/9b3c4648-019d-440e-b15c-a2d796e20012)
+  ![Donor Donate](https://github.com/user-attachments/assets/8082fdc3-7045-48b6-bcfd-0462fa3a9533)
 
 - **Pending Donation**
-  ![Screenshot 2024-06-19 152326](https://github.com/adiitya24/ANNADAATA/assets/124274939/45a0d3af-1689-4eef-889f-4d8f4587247f)
+  ![Donor Pending Donation](https://github.com/user-attachments/assets/26a88f72-62c1-4cbc-accf-44b88524e961)
 
 - **Previous Donation**
-  ![Screenshot 2024-06-19 153908](https://github.com/adiitya24/ANNADAATA/assets/124274939/bbcaaf98-9ba6-4d4e-97c1-bf685213bde4)
+  ![Donor Previous Donation](https://github.com/user-attachments/assets/0c45b423-7b5e-4b4e-9caa-eee0d3cb9aa2)
 
 
 ### **Agent**
 
 - **Dashboard**
-  ![Screenshot 2024-06-19 153158](https://github.com/adiitya24/ANNADAATA/assets/124274939/47dfc14e-11db-4656-b685-e9405418a6a7)
+  ![Agent Dashboard](https://github.com/user-attachments/assets/b455dce7-9ed9-43d4-98ec-7e60b7daf317)
 
 - **Pending Collections**
-  ![Screenshot 2024-06-19 152946](https://github.com/adiitya24/ANNADAATA/assets/124274939/1664fc98-2724-4181-a9ea-d8f5a9d36084)
+ ![Agent Pending Collections](https://github.com/user-attachments/assets/1cf6df62-e2fe-445e-9cd2-f151adb836d4)
 
 - **Previous Collections**
-  ![Screenshot 2024-06-19 153024](https://github.com/adiitya24/ANNADAATA/assets/124274939/3af6c0ab-ef5c-4137-8bb0-259a0465e933) -->
+   ![Agent Previous Collections](https://github.com/user-attachments/assets/e7617b4e-21f9-4c1f-a854-1400ea934fe5) 
 
 
 ## **Features**
